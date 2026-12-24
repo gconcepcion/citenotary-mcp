@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.citenotary/citenotary-mcp",
+  "title": "CiteNotary Biomedical Ground-Truth MCP",
+  "description": "Verify PubMed/DOI citations, Retraction Watch, ClinicalTrials.gov halts, NIH grants & HGNC genes.",
+  "version": "0.1.0",
+  "websiteUrl": "https://citenotary.com",
+  "repository": {
+    "url": "https://github.com/gconcepcion/citenotary-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://citenotary.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (get a free 50-check/mo key at https://citenotary.com/app)",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "Your CiteNotary API key (cn_live_...) from https://citenotary.com/app",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 - **Remote Streamable HTTP MCP Endpoint:** `https://citenotary.com/mcp` *(zero local Python/Node packages or database downloads)*
 - **Free Sandbox API Key (`50` verifications/mo, no credit card):** [https://citenotary.com/app](https://citenotary.com/app)
-- **Empirical 2026 Benchmark (52,532 Citations Across 1,000 Biomedical Preprints):** [https://citenotary.com/study](https://citenotary.com/study)
+- **Empirical 2026 Benchmark (129,932 Citations Across 2,500 Biomedical Preprints):** [https://citenotary.com/study](https://citenotary.com/study)
 - **Offline Ed25519 Verification Public Key (JWK/PEM):** [`https://citenotary.com/.well-known/citenotary-key.json`](https://citenotary.com/.well-known/citenotary-key.json)
 
 ---
@@ -13,7 +13,7 @@
 
 LLMs routinely invent plausible PMIDs/DOIs, attach real identifiers to contradicted or unrelated claims, cite "zombie" papers retracted years prior, overlook `TERMINATED` ClinicalTrials.gov trials, or propagate Excel-corrupted gene symbols (`1-Mar` / `MARCH1` $\rightarrow$ `MARCHF1`).
 
-In our [2026 audit of 1,000 biomedical preprints](https://citenotary.com/blog/2026-preprint-audit) (`52,532` references), **1.0%** of manuscripts contained hard registry failures—and **86% (6 of 7)** of retraction-citing preprints cited "zombie" papers that had already been formally retracted months or up to **14.9 years** before preprint upload.
+In our [2026 audit of 2,500 biomedical preprints](https://citenotary.com/blog/2026-preprint-audit) (`129,932` references / `117,077` DOI citations), **23 manuscripts (`0.92%`)** contained hard registry failures (including **3 commercial biotech/pharma preprints**)—and **74% (14 of 19)** of retraction-citing preprints cited "zombie" papers that had already been formally retracted months or up to **21.1 years** before preprint upload (including a *Science* paper retracted in 2005 for ORI-investigated data fabrication).
 
 ---
 

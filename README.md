@@ -49,7 +49,7 @@ claude mcp add --transport http citenotary https://citenotary.com/mcp \
 
 | MCP Tool | What It Verifies |
 | :--- | :--- |
-| `verify_citations` | Checks DOIs, PMIDs, claimed Title/Author/Year, and citing sentences against **PubMed**, **Crossref**, **EuropePMC**, and **74,800+ Retraction Watch** records—catching hallucinated IDs, zombie retractions, expressions of concern, and **abstract contradictions**. |
+| `verify_citations` | Checks DOIs, PMIDs, claimed Title/Author/Year, and citing sentences against **PubMed**, **Crossref**, **EuropePMC**, and **74,900+ Retraction Watch** records—catching hallucinated IDs, zombie retractions, expressions of concern, and **abstract contradictions**. |
 | `verify_clinical_trials` | Validates `NCT########` IDs against **ClinicalTrials.gov API v2**, flagging `TERMINATED`, `WITHDRAWN`, or `SUSPENDED` studies along with `whyStopped` safety/futility reasons. |
 | `verify_nih_grants` | Verifies federal NIH grant numbers (`1R01CA...`, `R44GM...`) against **NIH RePORTER v2**, returning Contact PI, awardee institution, and cumulative funding. |
 | `verify_gene_symbols` | Validates human gene symbols against **45,600+ official HGNC records** (`61,000+` aliases), catching hallucinated genes and Excel auto-date corruptions (`MARCH1`/`1-Mar` $\rightarrow$ `MARCHF1`, `SEPT2`/`2-Sep` $\rightarrow$ `SEPTIN2`). |
